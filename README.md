@@ -66,8 +66,8 @@ Higher SNR values indicate better signal quality, while lower values indicate mo
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/yourusername/The_effect_of_thermal_noise_on_signals_in_telecommunication_systems.git
-cd The_effect_of_thermal_noise_on_signals_in_telecommunication_systems
+git clone https://github.com/ALIASHRAFPOUR1382/thermal-noise-telecommunication-signals.git
+cd thermal-noise-telecommunication-signals
 ```
 
 2. Install required packages:
@@ -252,7 +252,7 @@ This project is open source and available under the MIT License.
 
 ## 👤 Author
 
-[Your Name]
+[Ali Ashrafpour]
 
 ## 🙏 Acknowledgments
 
